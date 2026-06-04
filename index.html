@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Bambi Queens - Queen Training Log</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <div id="app" class="flex min-h-screen flex-col">
+    <!-- Header -->
+    <header id="app-header" class="app-header">
+      <div class="app-logo">
+        <span class="app-logo__icon">👑</span>
+        <span class="app-logo__text">Bambi Queens</span>
+      </div>
+      <div class="header-info">
+        <h1 class="header-title" data-i18n="header.home">Training Log</h1>
+        <p class="header-subtitle" data-i18n="header.homeSub">Your journey, your story</p>
+      </div>
+    </header>
+
+    <!-- Main content area -->
+    <main id="view-container" class="view-container" data-view="home">
+      <!-- Views render here -->
+    </main>
+
+    <!-- Bottom navigation -->
+    <nav id="nav-container" class="nav-container">
+      <!-- Navigation renders here -->
+    </nav>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
